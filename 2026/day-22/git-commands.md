@@ -34,3 +34,10 @@ You curate what belongs together and move those changes to the Staging Area usin
 
 You lock in that curated snapshot permanently into your Local Repository history using git commit.
 
+
+
+3. Answer in your notes:
+   - What is the difference between clone and fork?
+   - When would you clone vs fork?
+   - After forking, how do you keep your fork in sync with the original repo?
+
